@@ -124,7 +124,6 @@ export const editableTargets: EditorTarget[] = [
   {id:"footer",label:"Bottom bar",selector:".pp-mnb-wrapper, .pp-footer, footer",panel:"controls",kind:"layout"},
   {id:"header-left",label:"Top-bar left group",selector:".pp-top-bar-left",panel:"controls",kind:"element"},
   {id:"logo",label:"Janitor logo",selector:".pp-top-bar-logo, .profile-top-bar-logo-box",panel:"controls",kind:"element"},
-  {id:"custom-header-logo",label:"Custom header logo",selector:".junko-header-logo",panel:"controls",kind:"element"},
   {id:"logo-name",label:"Janitor logo word",selector:".profile-top-bar-logo-name",panel:"controls",kind:"element"},
   {id:"home-link",label:"Top-bar Home link",selector:".profile-top-bar-home",panel:"controls",kind:"element"},
   {id:"logo-beta",label:"Janitor beta label",selector:".profile-top-bar-logo-sub-name",panel:"controls",kind:"element"},
