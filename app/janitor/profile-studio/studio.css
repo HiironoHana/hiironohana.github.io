@@ -28,8 +28,10 @@
 .save-state { margin: auto; color: #7d747b; font-size: 10px; letter-spacing: .06em; }
 .save-state i, .preview-toolbar i { display: inline-block; width: 6px; height: 6px; margin-right: 6px; background: #4d9a6d; border-radius: 50%; box-shadow: 0 0 0 3px #dbe9df; }
 .top-actions { display: flex; gap: 7px; }
-.history-actions { display: flex; gap: 4px; }
+.history-actions { display: flex; align-items: center; gap: 4px; }
 .history-actions button { width: 31px; height: 30px; padding: 0; font-size: 14px; }
+.feedback-link { display: inline-flex; align-items: center; height: 30px; padding: 0 10px; border: 1px solid var(--border); border-radius: var(--radius-sm); color: var(--muted); font-size: 11px; font-weight: 700; text-decoration: none; }
+.feedback-link:hover { border-color: var(--accent); color: white; background: var(--accent-soft); }
 .top-actions button, .preview-toolbar > button { font-size: 10px; }
 .primary { background: var(--ink); border-color: var(--ink); color: white; }
 .primary:hover { background: #312b34; border-color: #312b34; }
