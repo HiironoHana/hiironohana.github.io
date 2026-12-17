@@ -1,0 +1,90 @@
+{
+  "width": 1104,
+  "height": 1824,
+  "sprites": {
+    "front-hair": [
+      270,
+      18,
+      650,
+      642,
+      "front-hair.webp"
+    ],
+    "back-hair": [
+      275,
+      23,
+      650,
+      730,
+      "back-hair.webp"
+    ],
+    "head": [
+      425,
+      119,
+      365,
+      512,
+      "head.webp"
+    ],
+    "neck": [
+      374,
+      553,
+      442,
+      267,
+      "neck.webp"
+    ],
+    "torso": [
+      227,
+      716,
+      685,
+      1160,
+      "torso.webp"
+    ],
+    "left-arm": [
+      189,
+      772,
+      213,
+      1066,
+      "left-arm.webp"
+    ],
+    "right-arm": [
+      754,
+      772,
+      211,
+      1066,
+      "right-arm.webp"
+    ],
+    "left-eye": [
+      487,
+      378,
+      91,
+      83,
+      "left-eye.svg"
+    ],
+    "right-eye": [
+      670,
+      378,
+      91,
+      83,
+      "right-eye.svg"
+    ],
+    "left-pupil": [
+      507,
+      384,
+      51,
+      70,
+      "left-pupil.svg"
+    ],
+    "right-pupil": [
+      690,
+      384,
+      51,
+      70,
+      "right-pupil.svg"
+    ],
+    "cheek": [
+      471,
+      456,
+      111,
+      51,
+      "cheek.svg"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+.desktop{--accent:#b4a1db;--accent-edge:#665d82;--accent-soft:#393343;--accent-calendar:#745e79}
+.desktop[data-accent=amber]{--accent:#e7bc83;--accent-edge:#856a48;--accent-soft:#433525;--accent-calendar:#795d3f}
+.desktop[data-accent=mint]{--accent:#9dcdb1;--accent-edge:#567b68;--accent-soft:#253c34;--accent-calendar:#426b55}
+.desktop[data-accent=steel]{--accent:#a9c5e1;--accent-edge:#556b83;--accent-soft:#29374a;--accent-calendar:#445f78}
+.desktop[data-wallpaper=slate] .wall,.pref-sample[data-sample=slate]{background:radial-gradient(ellipse at 51% 37%,#50667b 0%,#2b3c51 32%,#131e2d 66%,#090f19 96%)}
+.desktop[data-wallpaper=pine] .wall,.pref-sample[data-sample=pine]{background:radial-gradient(ellipse at 51% 37%,#455f50 0%,#273b35 32%,#101f1b 66%,#080f0e 96%)}
+.pref-sample[data-sample=original]{background:radial-gradient(ellipse at 51% 37%,#47444a 0%,#28262e 31%,#111018 62%,#08080e 93%)}
+.desktop[data-character=false] :is(#living-portrait,#head-bop,.presence),.desktop[data-calendar=false] .desk-calendar,.desktop[data-desktop-icons=false] .files{display:none}
+.desktop #deskDays .desk-today{background:var(--accent-calendar)}
+.desktop[data-accent]:not([data-accent=lavender]) .dock :is(button[aria-current=true],#menuToggle[aria-expanded=true]){background:var(--accent-soft);border-color:var(--accent-edge)}
+.desktop[data-accent]:not([data-accent=lavender]) .task-pin[data-running=true]::after{background:var(--accent)}
+.desktop[data-accent]:not([data-accent=lavender]) .app-menu button:is(:hover,[data-current=true]){background:var(--accent-soft);border-color:var(--accent-edge)}
+.desktop[data-accent]:not([data-accent=lavender]) .window:focus-within{border-color:var(--accent-edge)}
+.window[data-app=settings]{width:min(565px,calc(100vw - 24px));left:max(12px,calc(50vw - 282px));top:clamp(10px,6vh,60px);height:min(675px,calc(100% - 24px));border-color:#6b6474;background:#211f28;color:#ede9f2;font:14px/1.35 "Segoe UI",Tahoma,sans-serif}
+.window[data-app=settings] .win-content{padding:0;display:flex;flex-direction:column;min-height:0;flex:1;overflow:hidden}
+.window[data-app=settings] .titlebar{flex:none;height:34px;background:#282530;border-color:#494352;padding:0 0 0 11px;font:inherit}
+.window[data-app=settings] .titlebar>span{display:flex;align-items:center;gap:8px}
+.window[data-app=settings] .titlebar>span svg{width:15px;height:15px;color:var(--accent)}
+.window[data-app=settings] .title-actions button{background:transparent;border:0;border-left:1px solid #494352;border-radius:0;height:100%;width:41px;font:18px/1 "Segoe UI",sans-serif}
+.pref-scroll{padding:17px 19px;min-height:0;overflow:auto;overscroll-behavior:contain}
+.pref-scroll h1{font:600 23px/1.2 "Segoe UI",sans-serif;margin:0 0 17px}
+.pref-section+.pref-section{margin-top:14px}
+.pref-section{border:1px solid #49434f;border-radius:4px;background:#25222c}
+.pref-section h2{margin:0;padding:8px 11px;font-size:13px;font-weight:600;background:#2c2934;border-bottom:1px solid #49434f}
+.pref-palette{margin:0;border:0;padding:9px 11px 6px;min-width:0}
+.pref-palette legend{float:left;width:100%;font-size:12px;padding:0;margin:0 0 5px}
+.pref-wallpapers,.pref-accents{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;clear:both}
+.pref-accents{grid-template-columns:repeat(4,minmax(0,1fr))}
+.pref-option{display:grid;gap:4px;position:relative;padding:4px;cursor:pointer;font-size:11px;min-width:0}
+.pref-accents .pref-option{grid-template-columns:16px minmax(0,1fr);align-items:center}
+.pref-option input{position:absolute;opacity:0;width:1px;height:1px}
+.pref-option:has(input:checked){outline:1px solid var(--accent-edge);border-radius:3px;background:var(--accent-soft)}
+.pref-option:has(input:focus-visible){outline:2px solid var(--accent)}
+.pref-sample{display:block;height:35px;border:1px solid #81778880;border-radius:2px}
+.pref-accents .pref-sample{height:16px;background:#b4a1db}
+.pref-sample[data-sample=amber]{background:#e7bc83}.pref-sample[data-sample=mint]{background:#9dcdb1}.pref-sample[data-sample=steel]{background:#a9c5e1}
+.pref-row{min-height:45px;padding:7px 11px;display:flex;align-items:center;gap:9px;justify-content:space-between;border-top:1px solid #403a48}
+.pref-row strong,.pref-row small{display:block}.pref-row strong{font-size:13px;font-weight:500}.pref-row small{color:#c3baca;font-size:11px}
+.pref-switch{appearance:none;width:34px;height:19px;border-radius:12px;margin:0;flex:0 0 auto;background:#16141c;border:1px solid #777080;position:relative;cursor:pointer}
+.pref-switch::after{content:"";position:absolute;left:3px;top:3px;width:11px;height:11px;border-radius:100%;background:#c9c0d0}
+.pref-switch:checked{background:var(--accent);border-color:var(--accent)}
+.pref-switch:checked::after{left:18px;background:#2a2335}
+.pref-footer{margin-top:auto;flex:none;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 13px;border-top:1px solid #49434f;background:#292631;color:#c3baca;font-size:11px}
+.pref-row button,.pref-row select,.pref-footer button{font:12px "Segoe UI",sans-serif;min-height:31px;padding:4px 8px;border:1px solid #655c70;border-radius:3px;background:#36313e;color:#f0eaf4;color-scheme:dark;white-space:nowrap}
+.pref-row button:hover,.pref-footer button:hover{background:var(--accent-soft);border-color:var(--accent)}
+@media(max-width:680px){
+ .pref-scroll{padding:13px 10px}.pref-row{min-height:49px}.pref-option{font-size:10px}.pref-footer button,.pref-row select,.pref-row button{min-height:39px}
+}

@@ -1,0 +1,5 @@
+Artwork: Cburnett chess pieces by Colin M. L. Burnett (Cburnett), used unmodified under CC BY-SA 3.0.
+Author: https://commons.wikimedia.org/wiki/User:Cburnett
+Source: https://github.com/lichess-org/lila/tree/3aaef3f7d00445fe99238ddf616318cd96fc1a23/public/piece/cburnett
+Original set: https://commons.wikimedia.org/wiki/Category:SVG_chess_pieces
+License: https://creativecommons.org/licenses/by-sa/3.0/

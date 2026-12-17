@@ -1,0 +1,26 @@
+1:"$Sreact.fragment"
+2:I[2911,["131","static/chunks/app/janitor/profile-studio/page-461fb7ce8ad017bf.js"],"default"]
+3:I[484,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+8:I[484,[],"ViewportBoundary"]
+9:I[484,[],"MetadataBoundary"]
+a:I[6869,[],"IconMark"]
+c:I[7121,[],""]
+d:I[4581,[],""]
+11:I[8500,["500","static/chunks/500-b13bb91f5a6311b6.js","32","static/chunks/app/janitor/page-df8ca3e5cb0c4088.js"],""]
+:HL["/apps/patchies/_next/static/css/ac39271160346632.css","style"]
+:HL["/apps/patchies/_next/static/css/dbadfd98c0d746c3.css","style"]
+7:X
+10:X
+10:C
+0:{"buildId":"JJAoMaJY06pS4NEDn2Er9","data":[{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":"$@6","staleTime":"$7","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L8",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L9",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Janitor Profile Studio — drag everything | Patchies"}],["$","meta","1",{"name":"description","content":"Move and resize Janitor profile elements, build custom layers, apply complete themes, recover autosaves, and export one About Me source block."}],["$","link","2",{"rel":"canonical","href":"https://hiironohana.github.io/janitor/profile-studio/"}],["$","meta","3",{"property":"og:title","content":"Patchies Janitor Profile Studio"}],["$","meta","4",{"property":"og:description","content":"A visual drag-and-resize editor for Janitor.AI creator profiles."}],["$","meta","5",{"property":"og:url","content":"https://hiironohana.github.io/janitor/profile-studio/"}],["$","meta","6",{"property":"og:image","content":"https://hiironohana.github.io/og.png"}],["$","meta","7",{"property":"og:image:width","content":"1731"}],["$","meta","8",{"property":"og:image:height","content":"908"}],["$","meta","9",{"property":"og:image:alt","content":"Patchies Profile Studio"}],["$","meta","10",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","11",{"name":"twitter:title","content":"Patchies Janitor Profile Studio"}],["$","meta","12",{"name":"twitter:description","content":"Drag, resize, style, recover, and export your Janitor profile."}],["$","meta","13",{"name":"twitter:image","content":"https://hiironohana.github.io/og.png"}],["$","link","14",{"rel":"icon","href":"/apps/patchies/icon.png?284cec58579ea366","type":"image/png","sizes":"128x128"}],["$","$La","15",{}]]}]}]}],null]}],"isPartial":"$@b","staleTime":"$7","varyParams":null},{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/apps/patchies/_next/static/css/ac39271160346632.css","precedence":"next"}]],["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"isPartial":"$@e","staleTime":"$7","varyParams":null},{"rsc":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"isPartial":"$@f","staleTime":"$7","varyParams":"$10"},{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/apps/patchies/_next/static/css/dbadfd98c0d746c3.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"h-full antialiased","children":["$","body",null,{"className":"min-h-full flex flex-col","children":["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}],"notFound":[["$","main",null,{"className":"site-shell grid min-h-screen place-items-center overflow-hidden bg-[#0b0a0f] px-5 text-[#f8f3eb]","children":[["$","div",null,{"className":"paper-noise pointer-events-none fixed inset-0"}],["$","section",null,{"className":"relative max-w-2xl text-center","children":[["$","p",null,{"className":"text-8xl font-black tracking-[-.08em] text-[#ff8fb3] md:text-9xl","children":"404"}],["$","h1",null,{"className":"mt-3 text-4xl font-black tracking-[-.05em] text-white md:text-6xl","children":"yeah, that thing isn't here."}],["$","p",null,{"className":"mx-auto mt-5 max-w-lg text-base leading-8 text-zinc-400","children":"Maybe I moved it. Maybe I broke it. Maybe it never existed and the URL is gaslighting both of us."}],["$","$L11",null,{"href":"/","className":"mt-8 inline-flex rounded-full bg-[#ff8fb3] px-6 py-3 text-sm font-black text-[#210d15] transition hover:-translate-y-1","children":"take me somewhere real →"}]]}]]}],[]]}]}]}]]}],"isPartial":"$@12","staleTime":"$7","varyParams":null}],"isUpgradeableISRFallback":false,"a":"$@13","rootVaryParams":null,"needsRuntimeRequest":"$@14"}
+5:null
+7:300
+14:true
+7:C
+13:0
+b:"$undefined"
+e:"$undefined"
+f:"$undefined"
+12:"$undefined"
+6:"$undefined"

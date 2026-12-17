@@ -1,0 +1,56 @@
+.layers{top:0;bottom:46px}
+.files{top:22px;left:16px;bottom:54px;max-width:min(36vw,360px);overflow:auto;scrollbar-width:thin}
+.files .icons{display:flex;flex-direction:column;flex-wrap:wrap;align-content:flex-start;gap:3px;margin-top:0;max-height:100%}
+.files .shortcut{background:transparent;border-radius:2px;box-shadow:none;width:86px;min-height:74px;padding:5px 4px;gap:4px;font:12px/1.26 "Segoe UI",Tahoma,sans-serif;color:#f1eef5;text-shadow:0 1px 2px #000}
+.files .shortcut svg{width:30px;height:30px;color:#c6bbf1}
+.files .shortcut span{width:100%;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow-wrap:anywhere}
+.files .shortcut:hover,.files .shortcut:focus-visible{background:#292636a8;border-color:#51485e}
+.files .shortcut[data-full="true"]::after{content:"";position:absolute;z-index:-1}
+.files .shortcut[data-full="true"] svg{filter:drop-shadow(0 0 3px #a0bcdd9c)}
+.dock{height:46px;padding:0 10px max(0px,env(safe-area-inset-bottom));gap:7px;letter-spacing:0;border-color:#494650;background:#1d1c24;color:#e3e1e9;font:13px "Segoe UI",Tahoma,sans-serif}
+.dock button{padding:0 9px;height:34px;background:transparent;border:1px solid transparent;border-radius:2px;gap:6px;white-space:nowrap;min-width:34px}
+.dock button:hover{background:#302d39;border-color:#474250}
+.dock button[aria-current=true],.dock #menuToggle[aria-expanded=true]{background:#393343;border-color:#514762}
+.dock #menuToggle{padding:0 10px}
+.dock #menuToggle svg{width:14px;height:14px}
+.task-pins,.task-tray,#runningApps{display:flex;gap:2px;align-items:center;min-width:0}
+.task-pins{padding:0 6px;border-inline:1px solid #393641}
+.task-pins button,.task-tray button{justify-content:center;padding:0;position:relative}
+.task-pins button[data-running=true]::after{content:"";position:absolute;bottom:1px;width:10px;height:2px;border-radius:1px;background:#a999b8}
+.task-pins button[data-running=true][aria-current=true]::after{width:17px}
+#runningApps{flex:1;overflow-x:auto;scrollbar-width:none}
+#runningApps button{flex:0 1 auto;min-width:45px;max-width:176px;color:#c8c3d2;border-color:#3e3a47}
+#runningApps button span{overflow:hidden;text-overflow:ellipsis}
+.task-tray{border-left:1px solid #393641;padding-left:4px;flex-shrink:0}
+.task-tray time{min-width:49px;text-align:right;font-variant-numeric:tabular-nums;padding-right:2px}
+.app-menu{bottom:50px;left:10px;padding:5px;background:#23212b;border:1px solid #56515e;border-radius:3px;color:#dedbe6;font:13px/1.3 "Segoe UI",Tahoma,sans-serif;box-shadow:0 10px 24px #0009}
+.app-menu button{margin:0;border:1px solid transparent;border-radius:2px;background:transparent;padding:7px 9px}
+.app-menu button:hover{background:#353040;border-color:#4b4256}
+.desktop-context{position:fixed;z-index:31;width:173px;padding:4px;background:#25242c;border:1px solid #625a6e;border-radius:3px;box-shadow:0 8px 26px #000b;font:13px/1.25 "Segoe UI",Tahoma,sans-serif}
+.desktop-context button{display:block;width:100%;text-align:left;background:transparent;border:1px solid transparent;border-radius:2px;padding:7px 8px}
+.desktop-context button:hover,.desktop-context button:focus-visible{background:#393243;border-color:#544961;outline:0}
+:is(#fileDialog,#emptyBinDialog){width:min(360px,calc(100vw - 32px));color:#ebe7f2;background:#22212a;padding:0;border:1px solid #696477;border-radius:4px;box-shadow:0 14px 40px #000b;font:13px/1.4 "Segoe UI",Tahoma,sans-serif}
+:is(#fileDialog,#emptyBinDialog)::backdrop{background:#0005}
+:is(#fileDialog,#emptyBinDialog) h2{margin:0;padding:9px 13px;background:#2c2936;font:inherit;border-bottom:1px solid #45404f}
+#fileDialog label{display:block;padding:13px 13px 0}
+#fileDialog input{display:block;margin-top:5px;width:100%;background:#15141b;border:1px solid #6b617e;border-radius:2px;padding:5px 7px;color:inherit}
+#fileDialog p{min-height:15px;margin:5px 13px;color:#ebb6b4}
+:is(#fileDialog,#emptyBinDialog) footer{display:flex;justify-content:flex-end;gap:7px;padding:3px 13px 12px}
+:is(#fileDialog,#emptyBinDialog) button{min-width:60px;background:#302a3d;border:1px solid #5b506b;border-radius:2px;padding:4px 9px}
+.window[hidden]{display:none}
+.titlebar .title-actions{height:100%;display:flex;align-items:center;gap:4px}
+.window:is(.text-viewer,[data-app=explorer]) .title-actions button{background:transparent;border:0;border-left:1px solid #373640;border-radius:0;height:100%;width:41px;font:18px/1 "Segoe UI",sans-serif}
+.window .title-actions button[data-minimize]:hover{background:#393443}
+.window .title-actions button[data-close]:hover{background:#873a48}
+.note-editor{width:100%;min-height:155px;resize:vertical;border:1px solid #4d4859;border-radius:2px;padding:8px;background:#16151a;color:#dedde4;font:13px/1.6 Consolas,"Liberation Mono",monospace}
+.note-state{min-height:1em;font:11px "Segoe UI",Tahoma,sans-serif;color:#a7a5b1}
+@media(max-width:680px){
+ .dock{padding-inline:6px;gap:3px;height:46px}.layers{inset:0 0 46px}.files{top:12px;left:7px}.files .shortcut{width:73px;min-height:63px;font-size:11px}.files .shortcut svg{width:24px;height:24px}
+ .dock #menuToggle{padding-inline:5px}.task-pins{padding-inline:3px}.dock .task-pin,.dock .task-tray button{min-width:30px}.task-tray time{min-width:39px}
+}
+
+#emptyBinDialog .purge-message{margin:0;padding:14px 13px 10px;font-size:.94rem}
+#emptyBinDialog [role=status]{margin:0 13px 10px;color:#f2b8c0}
+#emptyBinDialog [role=status]:empty{display:none}
+#emptyBinDialog [type=submit]{background:#66303b;border-color:#945560}
+#emptyBinDialog button:disabled,.context-list button:disabled{opacity:.45}

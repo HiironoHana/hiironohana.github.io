@@ -1,0 +1,28 @@
+.dock #menuToggle{font-weight:600;min-width:57px;justify-content:center;letter-spacing:0;padding:0 10px}
+.app-menu{width:min(330px,calc(100vw - 20px));bottom:50px;left:8px;padding:0;border-color:#5d5867;background:#232229;max-height:calc(100dvh - 60px);overflow:hidden;display:flex;flex-direction:column}
+.app-menu[hidden],.desktop-context[hidden],.context-sub[hidden]{display:none}
+.menu-searchbar{display:flex;gap:8px;align-items:center;margin:10px 10px 8px;padding:0 8px;height:34px;background:#1a1920;border:1px solid #4d4859;border-radius:2px;flex-shrink:0;color:#a8a2b3}
+.menu-searchbar:focus-within{border-color:#a994bc}
+.menu-searchbar svg,.menu-icon svg{width:16px;height:16px;flex-shrink:0}
+.menu-searchbar input{width:100%;min-width:0;background:transparent;color:#eae5ee;border:0;outline:0;font:inherit}
+.menu-searchbar input:focus-visible{outline:0}
+#menuResults{padding:0 6px 6px;min-height:0;overflow:auto;overscroll-behavior:contain}
+.menu-group{font-size:11px;color:#aca5b6;padding:6px 8px 3px;border-top:1px solid #3c3944;margin-top:3px}
+.menu-group:first-child{border-top:0;margin-top:0}
+.app-menu .menu-row{display:flex;align-items:center;gap:9px;min-height:35px;padding:5px 8px}
+.menu-icon{width:18px;height:18px;display:grid;place-items:center;flex:none;color:#b5aabc}
+.menu-entry{display:grid;gap:1px;min-width:0;flex:1}
+.menu-name,.menu-location{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.menu-location{font-size:11px;color:#aaa2af}
+.app-menu .menu-row[data-current=true],.app-menu .menu-row:focus-visible{background:#383141;border-color:#564864;outline:0}
+.app-menu .menu-empty{margin:0;padding:14px 8px;color:#bcb5c3}
+.menu-bottom{padding:4px 6px;border-top:1px solid #3c3944;background:#26242c;flex-shrink:0}
+.menu-bottom button{padding:4px 8px;min-height:27px;color:#bdb5c8;font-size:12px}
+.desktop-context{position:fixed;inset:0 auto auto 0;width:0;height:0;padding:0;border:0;box-shadow:none;background:transparent;z-index:31}
+.context-list{position:fixed;width:212px;padding:4px;background:#25242c;border:1px solid #625a6e;border-radius:3px;box-shadow:0 8px 26px #000b;font:13px/1.2 "Segoe UI",Tahoma,sans-serif}
+.context-list button{display:grid;grid-template-columns:16px 1fr auto;align-items:center;column-gap:8px;min-height:30px;text-align:left;padding:4px 7px;white-space:nowrap}
+.context-list .context-icon{height:15px;display:grid;place-items:center;color:#c5bacc}
+.context-list svg{width:15px;height:15px}
+.context-list button[aria-expanded=true]{background:#393243;border-color:#544961}
+.context-arrow{font-size:16px;color:#b7a9c2}
+.context-separator{height:1px;background:#474050;margin:3px 4px 3px 30px}

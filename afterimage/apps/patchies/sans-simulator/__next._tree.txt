@@ -1,0 +1,2 @@
+:HL["/apps/patchies/_next/static/css/dbadfd98c0d746c3.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"sans-simulator","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"JJAoMaJY06pS4NEDn2Er9"}

@@ -1,0 +1,34 @@
+@font-face{font-family:AfterimageTiles;src:url(mahjong-glyphs.woff) format("woff");font-display:swap}
+.window[data-app=mahjong]{width:min(700px,calc(100vw - 24px));left:max(12px,calc(50vw - 350px));top:clamp(10px,6vh,60px);background:#252323;border-color:#6a6059;color:#eee9dc;font:14px/1.35 "Segoe UI",Tahoma,sans-serif}
+.window[data-app=mahjong] .win-content{padding:0}
+.window[data-app=mahjong] .titlebar{flex:none;height:34px;background:#302a2a;border-color:#4b403c;padding:0 0 0 11px;font:inherit}
+.window[data-app=mahjong] .titlebar>span{display:flex;align-items:center;gap:7px}
+.window[data-app=mahjong] .titlebar>span svg{width:15px;height:15px}
+.window[data-app=mahjong] .title-actions button{background:transparent;border:0;border-left:1px solid #483e3b;border-radius:0;height:100%;width:41px;font:18px/1 "Segoe UI",sans-serif}
+.mah-top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px}
+.mah-top strong{font:600 19px/1.2 Georgia,serif}
+.mah-top span{font-size:11px;color:#c5b7a7;margin-left:9px}
+.mah-count{font:12px/1.2 "Segoe UI",sans-serif;color:#dbcdb5;font-variant-numeric:tabular-nums;white-space:nowrap}
+.mah-mat{display:grid;place-items:center;margin:0 10px;padding:10px 8px;background:radial-gradient(ellipse at 42% 23%,#374f46,#263b35 68%,#1d302d);border:1px solid #69584b;border-radius:3px;box-shadow:inset 0 0 16px #19171888}
+.mah-table{width:min(100%,550px);aspect-ratio:8.55/5.75;position:relative;container-type:inline-size}
+.mah-tile{position:absolute;z-index:calc(1 + var(--z)*10);left:calc((var(--x)*11.65% + 3.9% - var(--z)*1.24%));top:calc(var(--y)*15.9% + 3.8% - var(--z)*1.35%);width:11.4%;height:15.5%;display:grid;place-items:center;background:linear-gradient(147deg,#fff1d2,#e6d3ac 88%);color:#322a2c;border:1px solid #a68f70;border-radius:12%;padding:0 4% 1%;padding-inline:0;box-shadow:1px 2px 0 #745c43,2px 4px 0 #374b42,3px 5px 3px #101e1aba;cursor:pointer;touch-action:manipulation}
+.mah-tile[hidden]{display:none}
+.mah-tile[data-free=false]{background:linear-gradient(147deg,#d9ccad,#b9a783);cursor:default}
+.mah-tile[data-free=true]:hover{background:#fff3d4}
+.mah-tile[aria-pressed=true],.mah-tile.mah-hint{background:#ffe5a0;box-shadow:0 0 0 2px #fbc487,2px 4px 0 #374b42,3px 5px 3px #101e1aba}
+.mah-tile:focus-visible{outline:2px solid #fff;outline-offset:0}
+.mah-tile svg{width:77%;height:91%;max-height:100%}
+.mah-tile small{position:absolute;top:2%;right:7%;font:600 clamp(7px,2.1cqw,11px)/1 sans-serif;color:#4b4339}
+.mah-honor,.mah-char{font:700 clamp(14px,5.2cqw,29px)/.93 AfterimageTiles,"Yu Mincho","Noto Serif CJK JP",serif}
+.mah-char{font-size:clamp(11px,3.8cqw,22px)}
+.mah-char i{display:block;color:#9e3b31;font-style:normal}
+.mah-honor[data-honor=G]{color:#306b4b}.mah-honor[data-honor=R]{color:#ab4436}.mah-honor[data-honor=P]{color:#31596e}
+.mah-bottom{padding:8px 13px 12px;color:#d9cebb}
+.mah-bottom p{margin:0 0 6px;font-size:12px}
+.mah-controls{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.mah-controls label{margin-right:auto;display:flex;align-items:center;gap:5px;font-size:12px}
+.mah-controls button,.mah-controls select{font:12px/1.25 "Segoe UI",sans-serif;padding:6px 9px;border:1px solid #6c5a4f;border-radius:2px;color:#f0e2c6;background:#3a312e;color-scheme:dark;min-height:33px}
+.mah-controls button:hover:not(:disabled){background:#574436}
+.mah-controls button:disabled{opacity:.42}
+.mah-bottom details{margin-top:7px;font-size:12px}.mah-bottom summary{cursor:pointer;width:max-content}.mah-bottom details p{margin-top:5px}
+@media(max-width:680px){.mah-top{padding:12px 10px}.mah-mat{margin:0 4px;padding:7px 4px}.mah-bottom{padding:10px 8px}.mah-controls button,.mah-controls select{min-height:38px;padding-inline:7px}}

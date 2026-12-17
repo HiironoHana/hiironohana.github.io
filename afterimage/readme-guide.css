@@ -1,0 +1,43 @@
+.window[data-app=readme]{
+ width:min(678px,calc(100vw - 32px));
+ left:clamp(16px,calc((100vw - 678px)/2),380px);
+}
+.window[data-app=readme] .win-content{padding:0}
+.readme-guide{color:#e5e0eb;background:#19191e}
+.rm-head{padding:18px 22px 16px;border-bottom:1px solid #3c3745}
+.rm-kicker{display:flex;align-items:center;gap:8px;color:#c5b7d5;font:600 .85rem/1.3 "Segoe UI",sans-serif}
+.rm-kicker span{width:12px;height:12px;border:1px solid #9384a1;background:#08070a}
+.readme-guide .rm-head h1{font:400 2.15rem/1.05 Georgia,serif;margin:6px 0 6px;letter-spacing:-.02em}
+.readme-guide .rm-head p,.readme-guide .rm-intro{font-size:.98rem;line-height:1.45;margin:0;color:#c8c0d0}
+.rm-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;padding:8px 12px;border-bottom:1px solid #383442;background:#141419}
+.rm-tabs button,.rm-actions button{display:inline-flex;align-items:center;gap:7px;min-height:39px;border:1px solid #494154;border-radius:4px;padding:6px 9px;background:#282331;color:#e3daee;font:600 .875rem/1.12 "Segoe UI",sans-serif;text-align:left;cursor:pointer}
+.rm-tabs button{justify-content:center;border-color:transparent;background:transparent;color:#c9c0d6}
+.rm-tabs button[aria-pressed=true]{border-color:#756282;background:#322a3f;color:#f5eafa}
+.rm-tabs button:hover,.rm-actions button:hover{background:#3d334a}
+.rm-tabs button:focus-visible,.rm-actions button:focus-visible{outline:2px solid #e6cef9;outline-offset:2px}
+.rm-tabs svg,.rm-actions svg{flex:none;fill:none;stroke:currentColor;stroke-width:1.45}
+.rm-page{padding:17px 22px 20px}
+.rm-page h2{color:#eee7f5;font:600 1.24rem/1.22 "Segoe UI",sans-serif;margin:0 0 4px;letter-spacing:0;text-transform:none}
+.rm-page figure{margin:12px 0 0;background:#13121a;border:1px solid #4b4257;border-radius:5px;overflow:hidden}
+.rm-diagram{display:block;stroke:none;fill:none;width:100%;height:auto;background:radial-gradient(ellipse at 42% 38%,#252130,#15141c 77%)}
+.rm-box{fill:#1d1b25;stroke:#61556e;stroke-width:1.2}
+.rm-highlight{fill:#33283f;stroke:#a78eb9;stroke-width:1.45}
+.rm-diagram text{stroke:none}
+.rm-line{fill:#f1e7fa;font:600 17px "Segoe UI",sans-serif}
+.rm-small{fill:#c5b6d2;font:600 15.5px "Segoe UI",sans-serif}
+.rm-icon{fill:none;stroke:#d9c5ed;stroke-width:1.4}
+.rm-divider{fill:none;stroke:#655670;stroke-width:1}
+.rm-arrow{fill:none;stroke:#dac6fa;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+.rm-pin{fill:#dfcbf5;stroke:#211929;stroke-width:2}
+.rm-pin-text{fill:#20172b;font:700 14px "Segoe UI",sans-serif;text-anchor:middle;dominant-baseline:central}
+.rm-cursor{fill:#e2cdef;stroke:#20192a;stroke-width:1.2}
+.rm-steps{counter-reset:rm-step;list-style:none;padding:0;display:grid;gap:7px;margin:12px 0 14px}
+.rm-steps li{counter-increment:rm-step;position:relative;padding-left:28px;color:#d7cfe0;font-size:1rem;line-height:1.46}
+.rm-steps li::before{content:counter(rm-step);position:absolute;left:0;top:.12rem;width:19px;height:19px;border-radius:50%;display:grid;place-items:center;background:#dfcbf5;color:#20172b;font:700 .75rem "Segoe UI",sans-serif}
+.rm-steps strong{color:#f3eaf9}
+.rm-actions{display:flex;flex-wrap:wrap;gap:8px}
+@media(max-width:680px){
+ .rm-head{padding:14px 14px 12px}.rm-page{padding:13px 14px 17px}
+ .rm-tabs{gap:4px;padding:7px 8px}.rm-tabs button{font-size:.79rem;min-height:43px;padding:5px 4px;gap:4px}.rm-tabs button svg{width:14px;height:14px}
+}
+@media(max-width:375px){.rm-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}

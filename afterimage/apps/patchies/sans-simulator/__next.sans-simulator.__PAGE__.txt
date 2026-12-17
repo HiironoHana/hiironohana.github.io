@@ -1,0 +1,24 @@
+1:"$Sreact.fragment"
+2:I[5902,["500","static/chunks/500-b13bb91f5a6311b6.js","867","static/chunks/app/sans-simulator/page-8336e1dab7edc78d.js"],"default"]
+3:I[484,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+8:I[484,[],"ViewportBoundary"]
+9:I[484,[],"MetadataBoundary"]
+a:I[6869,[],"IconMark"]
+c:I[7121,[],""]
+d:I[4581,[],""]
+10:I[8500,["500","static/chunks/500-b13bb91f5a6311b6.js","437","static/chunks/437-264dfdde16489e8a.js","974","static/chunks/app/page-5e3e0b91aa445245.js"],""]
+:HL["/apps/patchies/_next/static/css/dbadfd98c0d746c3.css","style"]
+7:X
+f:X
+f:C
+0:{"buildId":"JJAoMaJY06pS4NEDn2Er9","data":[{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":"$@6","staleTime":"$7","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L8",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L9",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Sans Simulator | Patchies"}],["$","meta","1",{"name":"description","content":"An Undertale-inspired browser boss fight with bones, blasters, touch controls, sound, and peer-to-peer co-op."}],["$","link","2",{"rel":"canonical","href":"https://hiironohana.github.io/sans-simulator/"}],["$","meta","3",{"property":"og:title","content":"Patchies Sans Simulator"}],["$","meta","4",{"property":"og:description","content":"Get attacked by a skeleton—in your browser."}],["$","meta","5",{"property":"og:url","content":"https://hiironohana.github.io/sans-simulator/"}],["$","meta","6",{"property":"og:image","content":"https://hiironohana.github.io/Images/sans_face_high_res.png"}],["$","meta","7",{"property":"og:image:alt","content":"Sans Simulator"}],["$","meta","8",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","9",{"name":"twitter:title","content":"Patchies Sans Simulator"}],["$","meta","10",{"name":"twitter:description","content":"An Undertale-inspired browser boss fight."}],["$","meta","11",{"name":"twitter:image","content":"https://hiironohana.github.io/Images/sans_face_high_res.png"}],["$","link","12",{"rel":"icon","href":"/apps/patchies/icon.png?284cec58579ea366","type":"image/png","sizes":"128x128"}],["$","$La","13",{}]]}]}]}],null]}],"isPartial":"$@b","staleTime":"$7","varyParams":null},{"rsc":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"isPartial":"$@e","staleTime":"$7","varyParams":"$f"},{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/apps/patchies/_next/static/css/dbadfd98c0d746c3.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"h-full antialiased","children":["$","body",null,{"className":"min-h-full flex flex-col","children":["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}],"notFound":[["$","main",null,{"className":"site-shell grid min-h-screen place-items-center overflow-hidden bg-[#0b0a0f] px-5 text-[#f8f3eb]","children":[["$","div",null,{"className":"paper-noise pointer-events-none fixed inset-0"}],["$","section",null,{"className":"relative max-w-2xl text-center","children":[["$","p",null,{"className":"text-8xl font-black tracking-[-.08em] text-[#ff8fb3] md:text-9xl","children":"404"}],["$","h1",null,{"className":"mt-3 text-4xl font-black tracking-[-.05em] text-white md:text-6xl","children":"yeah, that thing isn't here."}],["$","p",null,{"className":"mx-auto mt-5 max-w-lg text-base leading-8 text-zinc-400","children":"Maybe I moved it. Maybe I broke it. Maybe it never existed and the URL is gaslighting both of us."}],["$","$L10",null,{"href":"/","className":"mt-8 inline-flex rounded-full bg-[#ff8fb3] px-6 py-3 text-sm font-black text-[#210d15] transition hover:-translate-y-1","children":"take me somewhere real →"}]]}]]}],[]]}]}]}]]}],"isPartial":"$@11","staleTime":"$7","varyParams":null}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+5:null
+7:300
+13:true
+7:C
+12:0
+b:"$undefined"
+e:"$undefined"
+11:"$undefined"
+6:"$undefined"

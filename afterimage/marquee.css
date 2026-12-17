@@ -1,0 +1,23 @@
+.file-marquee{position:fixed;z-index:6;box-sizing:border-box;pointer-events:none;border:1px solid #c9b3ed;background:#a989df35}
+.file-marquee[hidden]{display:none}
+.desktop .shortcut[aria-pressed=true]{background:#78649e4a;box-shadow:inset 0 0 0 1px #bca4ec85;border-radius:4px}
+/* The shell behaves like desktop chrome. Only its document surfaces are copyable. */
+.desktop{
+ -webkit-user-select:none;
+ user-select:none;
+}
+.desktop :is(
+ input,textarea,
+ [contenteditable]:not([contenteditable=false]),
+ .text-viewer pre,
+ .terminal-log,
+ .talk-line p,
+ .project-copy p,
+ .project-view .project-summary,
+ .chess-log ol,
+ .readme-guide p,
+ .rm-steps li
+){
+ -webkit-user-select:text;
+ user-select:text;
+}
