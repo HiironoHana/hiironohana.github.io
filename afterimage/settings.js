@@ -1,7 +1,7 @@
 'use strict';
 (()=>{
  const key='afterimage-settings-v1';
- const defaults=Object.freeze({wallpaper:'original',accent:'lavender',character:true,calendar:true,icons:true,sound:false,opening:true,clock:'24'});
+ const defaults=Object.freeze({wallpaper:'original',accent:'lavender',character:true,calendar:true,icons:true,opening:true,clock:'24'});
  const palettes={wallpaper:[['original','Original'],['slate','Blue Slate'],['pine','Pine']],accent:[['lavender','Lavender'],['amber','Amber'],['mint','Mint'],['steel','Steel']]};
  const choices={wallpaper:palettes.wallpaper.map(a=>a[0]),accent:palettes.accent.map(a=>a[0]),clock:['24','12']};
  const valid=(name,value)=>Object.hasOwn(defaults,name)&&(choices[name]?choices[name].includes(value):typeof value==='boolean');
@@ -16,7 +16,7 @@
  let state={...defaults},canSave=true;
  try{
   const previous=JSON.parse(localStorage.getItem(key)||'null');
-  state=normalized(previous||{sound:localStorage.getItem('afterimage-sound')==='1'});
+  state=normalized(previous);
  }catch{}
  function apply(){
   desk.dataset.wallpaper=state.wallpaper;desk.dataset.accent=state.accent;
@@ -47,7 +47,6 @@
    +'<label class="pref-row"><span><strong>Clock format</strong></span><select name="clock"><option value="24">24-hour</option><option value="12">12-hour</option></select></label>'
    +'<div class="pref-row"><span><strong>Icon layout</strong><small>Put shortcuts back in their default grid.</small></span><button type="button" data-pref-action="arrange">Arrange icons</button></div>'
    +'</section><section class="pref-section" aria-label="Startup"><h2>Startup</h2>'
-   +check('sound','Sound effects','Play sound when the screen breaks.')
    +check('opening','Opening animation','Play the intro when you open the site.')
    +'</section></div><footer class="pref-footer"><span role="status">Saved in this browser</span><button type="button" data-pref-action="reset">Restore defaults</button></footer>';
   const fields=[...host.querySelectorAll('input,select')], status=host.querySelector('[role=status]');

@@ -56,7 +56,7 @@ window.afterimageProjects=Object.freeze({
  'sans-simulator':{
   name:'Sans Simulator',type:'Browser game',keywords:'undertale sans bones blasters co-op',icon:'ex-game',
   summary:'Dodge bones and blasters in my Undertale-inspired boss fight. Play solo or make a co-op room.',
-  embed:{source:patchiesSource+'sans-simulator',pages:[['Sans Simulator','/sans-simulator/']]}
+  embed:{source:patchiesSource+'sans-simulator',pages:[['Sans Simulator','/sans-simulator/?v=silent']]}
  },
  'janitor-tools':{
   name:'Profile Studio',type:'JanitorAI creator tool',keywords:'janitor ai profile studio css html editor',icon:'ex-project',

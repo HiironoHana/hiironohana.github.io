@@ -1,6 +1,6 @@
 'use strict';
 const byId=id=>document.getElementById(id);
-const desktop=byId('desktop'),boot=byId('boot'),layers=byId('layers'),menu=byId('appMenu'),menuToggle=byId('menuToggle'),soundToggle=byId('soundToggle');
+const desktop=byId('desktop'),boot=byId('boot'),layers=byId('layers'),menu=byId('appMenu'),menuToggle=byId('menuToggle');
 const phone=matchMedia('(max-width:680px), (max-width:950px) and (max-height:520px) and (pointer:coarse)');
 const preferences=window.afterimageSettings;
 const portfolio=window.afterimagePortfolio;
@@ -13,46 +13,13 @@ const fileText={
  readme:lines(readmeDoc.querySelectorAll('h1,p:not(.label)')),
  'display-error':byId('display-error').content.textContent.trim()
 };
-let z=1,active=null,audio=null,sound=preferences.get().sound;
-function soundLabel(){soundToggle.setAttribute('aria-pressed',String(sound));soundToggle.querySelector('b').textContent=sound?'SOUND ON':'SOUND OFF'}
-soundLabel();
-function soundAt(mode='grip'){
- if(!audio||audio.state!=='running'||!sound)return;
- mode=mode===true?'tear':mode;
- const impact=mode==='impact',tear=mode==='tear',rate=audio.sampleRate,dur=impact?.62:tear?.39:.18,n=Math.floor(rate*dur);
- const buffer=audio.createBuffer(1,n,rate),out=buffer.getChannelData(0);
- let prev=0;
- const chips=[.026,.041,.067,.095,.134,.188,.243,.287];
- for(let i=0;i<n;i++){
-  const t=i/rate,white=Math.random()*2-1;
-  const diff=(white-prev)*.46;prev=white;
-  let v;
-  if(impact){
-   const bass=.61*Math.sin(2*Math.PI*(58*t-49*t*t))*Math.exp(-t*14);
-   const snap=.57*diff*Math.exp(-t*94)+.23*white*Math.exp(-t*52),ring=.13*Math.sin(2*Math.PI*138*t)*Math.exp(-t*26);
-   let scatter=0;
-   for(let j=0;j<chips.length;j++){let q=t-chips[j];if(q>=0&&q<.16){const hz=1680+(j*739)%3300;scatter+=(.11/(1+j*.21))*Math.sin(2*Math.PI*hz*q)*Math.exp(-q*58)*Math.min(1,q*1500)}}
-   v=bass+snap+ring+scatter;
-  }else if(tear){v=(.48*diff+.27*white+.12*Math.sin(2*Math.PI*93*t))*Math.exp(-t*9)*(0.65+0.35*Math.sin(2*Math.PI*37*t)**2);}
-  else{v=(.28*diff+.15*Math.sin(2*Math.PI*260*t))*Math.exp(-t*23);}
-  out[i]=Math.tanh(v)*Math.min(1,t*1200)*Math.min(1,(dur-t)*50);
- }
- const src=audio.createBufferSource(),gain=audio.createGain();gain.gain.value=impact?.84:tear?.48:.35;src.buffer=buffer;src.connect(gain).connect(audio.destination);src.start();
-}
-soundToggle.onclick=()=>preferences.set('sound',!sound);
-async function syncSound(preview=false){
- sound=preferences.get().sound;soundLabel();
- if(preview&&sound){
-  const Ac=window.AudioContext||window.webkitAudioContext;
-  if(Ac){audio??=new Ac();try{await audio.resume();soundAt(true)}catch{}}
- }
-}
+let z=1,active=null;
 let intro;
 function enter(){intro?.stop();boot.hidden=true;desktop.inert=false;}
-intro=makeAfterimageIntro(byId('tear-stage'),boot,enter,soundAt);
+intro=makeAfterimageIntro(byId('tear-stage'),boot,enter);
 function play(){closeMenu();fs.hide();desktop.inert=true;boot.hidden=false;if(matchMedia('(prefers-reduced-motion: reduce)').matches){enter();return}intro.play()}
 byId('skip').onclick=()=>{enter();(preferences.get().icons?desktop.querySelector('.shortcut'):menuToggle).focus()};
-byId('replay').onclick=async()=>{const Ac=window.AudioContext||window.webkitAudioContext;if(sound&&Ac){audio??=new Ac();try{await audio.resume()}catch{}}play()};
+byId('replay').onclick=play;
 function closeMenu(){menu.hidden=true;menuToggle.setAttribute('aria-expanded','false')}
 menuToggle.onclick=()=>{const open=menu.hidden;menu.hidden=!open;menuToggle.setAttribute('aria-expanded',String(open));if(open){fs.hide();launcher.open(!phone.matches)}};
 function syncTasks(){
@@ -203,7 +170,6 @@ function clock(){
 }
 clock();setInterval(clock,30000);
 window.addEventListener('afterimage-settings',({detail})=>{
- if(detail.name==='sound'||detail.name==='reset')syncSound(detail.name==='sound');
  if(detail.name==='clock'||detail.name==='reset')clock();
  if((detail.name==='icons'||detail.name==='reset')&&preferences.get().icons)iconLayout.refresh();
  if(detail.name==='character'||detail.name==='reset')window.dispatchEvent(new Event('afterimage-appearance'));

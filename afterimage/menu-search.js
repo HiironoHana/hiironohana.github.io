@@ -5,7 +5,7 @@ window.makeAfterimageMenu=(panel,fs)=>{
   ['explorer','File Explorer','ex-folder','files folders'],
   ['browser','Browser','ex-web','web internet search google'],
   ['talk','Talk with HER','ex-screen','chat conversation character girl prompt'],
-  ['settings','Settings','ex-settings','wallpaper accent personalization customize calendar sound'],
+  ['settings','Settings','ex-settings','wallpaper accent personalization customize calendar'],
   ['terminal','Terminal','term','command line shell console'],
   ['tictactoe','Tic-tac-toe','ex-game','game x o noughts crosses'],
   ['chess','Chess','ex-chess','game board checkmate knight'],

@@ -1,15 +1,14 @@
 'use strict';
 // Two 3×2 atlases of individually illustrated animation poses.
-function makeAfterimageIntro(canvas, overlay, done, sound) {
+function makeAfterimageIntro(canvas, overlay, done) {
  const images={};
  function load(key,src){return new Promise(resolve=>{const img=new Image();img.onload=()=>{images[key]=img;resolve()};img.onerror=resolve;img.src=src})}
  const ready=Promise.race([Promise.all([
   load('punch','ink-punch-poses.webp'),load('grip','ink-grip-poses.webp')]),
   new Promise(resolve=>setTimeout(resolve,2200))]);
  const ctx=canvas.getContext('2d',{alpha:true});
- let raf=0,start=null,w=1,h=1,lastBeat=-1;
+ let raf=0,start=null,w=1,h=1;
  const impact=.54,tear=1.94,total=2.91;
- const beats=[impact,1.16,1.31,1.74,tear];
  const clamp=x=>Math.min(1,Math.max(0,x));
  const smooth=x=>{x=clamp(x);return x*x*(3-2*x)};
  const easeOut=x=>1-Math.pow(1-clamp(x),3);
@@ -236,10 +235,9 @@ function makeAfterimageIntro(canvas, overlay, done, sound) {
  }
  function loop(now){if(start===null)start=now; const t=(now-start)/1000;
   if(t>=total){stop();done();return}
-  while(lastBeat+1<beats.length&&t>=beats[lastBeat+1]){lastBeat++;if(t-beats[lastBeat]<.11)sound(lastBeat===0?'impact':lastBeat>2?'tear':'grip')}
   draw(t);raf=requestAnimationFrame(loop);
  }
  function stop(){if(raf)cancelAnimationFrame(raf);raf=0;overlay.classList.remove('playing');ctx?.clearRect(0,0,w,h)}
- function play(){stop();if(!ctx){done();return}start=null;lastBeat=-1;overlay.classList.add('playing');draw(0);raf=requestAnimationFrame(loop)}
+ function play(){stop();if(!ctx){done();return}start=null;overlay.classList.add('playing');draw(0);raf=requestAnimationFrame(loop)}
  return {play,stop,ready};
 }
